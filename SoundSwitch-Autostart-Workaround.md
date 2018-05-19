@@ -1,4 +1,4 @@
-**Important: Requires that you are able to start SoundSwitch manually!**
+**:warning: Important: Requires that you are able to start SoundSwitch manually!**
 
 If your SoundSwitch installation has problems with the Autostart, like it crash on startup, **but** you can start SoundSwitch manually just fine, use the following workaround:
 
