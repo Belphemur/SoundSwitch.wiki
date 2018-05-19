@@ -5,6 +5,7 @@ If you want to translate SoundSwitch, please go to our [Weblate Project](https:/
 
 If the language you want to translate is not present, please open an issue and we'll add it as soon as possible.
 
-# Index 
+# Index
+- [SoundSwitch Configuration, Logfiles and Analyzation](https://github.com/Belphemur/SoundSwitch/wiki/Configuration,-Log-files-and-Analyzation)
 - [Add or modify another language](https://github.com/Belphemur/SoundSwitch/wiki/Add-or-modify-another-language)
-- [Configuration, Log files and Analyzation](https://github.com/Belphemur/SoundSwitch/wiki/Configuration,-Log-files-and-Analyzation)
+- [SoundSwitch Autostart Fix Workaround](https://github.com/Belphemur/SoundSwitch/wiki/SoundSwitch-Autostart-Fix-Workaround)
