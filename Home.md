@@ -7,5 +7,5 @@ If the language you want to translate is not present, please open an issue and w
 
 # Index
 - [SoundSwitch Configuration, Logfiles and Analyzation](https://github.com/Belphemur/SoundSwitch/wiki/Configuration,-Log-files-and-Analyzation)
-- [SoundSwitch Autostart Fix Workaround](https://github.com/Belphemur/SoundSwitch/wiki/SoundSwitch-Autostart-Fix-Workaround)
+- [SoundSwitch Autostart Workaround](https://github.com/Belphemur/SoundSwitch/wiki/SoundSwitch-Autostart-Workaround)
 - [Add or modify another language](https://github.com/Belphemur/SoundSwitch/wiki/Add-or-modify-another-language)
