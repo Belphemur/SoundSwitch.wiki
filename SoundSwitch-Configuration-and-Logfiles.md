@@ -8,4 +8,4 @@ All settings are stored inside two files:
 ### Logfiles and Analyzation
 The log files are located under `%AppData%\SoundSwitch\Logs`, they can be analyzed with the following tools:
 - SoundSwitch ≤4.3 - [TracerX-Viewer](https://www.codeproject.com/Articles/23424/TracerX-Logger-and-Viewer-for-NET) (portable).
-- SoundSwitch ≥4.4 - [Search on Google for a viewer](https://google.de)
+- SoundSwitch ≥4.4 - Use notepad
