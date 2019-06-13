@@ -9,3 +9,6 @@ If the language you want to translate is not present, please open an issue and w
 - [SoundSwitch Configuration and Logfiles](https://github.com/Belphemur/SoundSwitch/wiki/SoundSwitch-Configuration-and-Logfiles)
 - [SoundSwitch Autostart Workaround](https://github.com/Belphemur/SoundSwitch/wiki/SoundSwitch-Autostart-Workaround)
 - [Add or modify another language](https://github.com/Belphemur/SoundSwitch/wiki/Add-or-modify-another-language)
+
+## Troubleshooting
+- [Change playback device using plain windows](https://github.com/Belphemur/SoundSwitch/wiki/Troubleshooting:-Change-playback-device-using-plain-windows)
