@@ -7,9 +7,9 @@ If the language you want to translate is not present, please open an issue and w
 
 # Index
 - [SoundSwitch Configuration and Logfiles](https://github.com/Belphemur/SoundSwitch/wiki/SoundSwitch-Configuration-and-Logfiles)
-- [SoundSwitch Autostart Workaround](https://github.com/Belphemur/SoundSwitch/wiki/SoundSwitch-Autostart-Workaround)
 - [Add or modify another language](https://github.com/Belphemur/SoundSwitch/wiki/Add-or-modify-another-language)
 
 ## Troubleshooting
+- [Autostart of SoundSwitch does not work](https://github.com/Belphemur/SoundSwitch/wiki/Autostart-of-SoundSwitch-does-not-work)
 - [Running apps doesn't switch playback device](https://github.com/Belphemur/SoundSwitch/wiki/Running-apps-doesn't-switch-playback-device)
-- [Hotkeys does not work (anymore)](https://github.com/Belphemur/SoundSwitch/wiki/Hotkeys-does-not-work-(anymore))
+- [Hotkeys do not work (anymore)](https://github.com/Belphemur/SoundSwitch/wiki/Hotkeys-do-not-work-(anymore))
