@@ -12,3 +12,4 @@ If the language you want to translate is not present, please open an issue and w
 
 ## Troubleshooting
 - [Running apps doesn't switch playback device](https://github.com/Belphemur/SoundSwitch/wiki/Running-apps-doesn't-switch-playback-device)
+- [Hotkeys does not work (anymore)](https://github.com/Belphemur/SoundSwitch/wiki/Hotkeys-does-not-work-(anymore))
